@@ -1,6 +1,4 @@
-``Welcome to the django-personal-portfolio wiki!
-
-
+`<!DOCTYPE html>
 <html>
 <head>
 <style>
@@ -23,7 +21,7 @@ tr:nth-child(even) {
 </head>
 <body>
 
-## <h2>TEAM MEMBERS</h2>
+<h2>TEAM MEMBERS</h2>
 
 <table>
   <tr>
@@ -65,4 +63,4 @@ tr:nth-child(even) {
 
 </body>
 </html>
-
+`
