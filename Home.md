@@ -1,6 +1,6 @@
 Welcome to the django-personal-portfolio wiki!
 
-<!DOCTYPE html>
+
 <html>
 <head>
 <style>
