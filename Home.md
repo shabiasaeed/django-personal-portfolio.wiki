@@ -23,7 +23,7 @@ tr:nth-child(even) {
 </head>
 <body>
 
-<h2>TEAM MEMBERS</h2>
+## <h2>TEAM MEMBERS</h2>
 
 <table>
   <tr>
