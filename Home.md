@@ -36,6 +36,7 @@ tr:nth-child(even) {
     <td>Centro comercial Moctezuma</td>
     <td>Francisco Chang</td>
     <td>Mexico</td>
+    <td style="background-color: yellow">Jazz</td>
   </tr>
   <tr>
     <td>Ernst Handel</td>
